@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const AFFILIATE_TAG = "quickgiftfi09-20";
+const AFFILIATE_TAG = "quickgiftfi05-20";
 
 const occasions = ["Birthday", "Christmas", "Anniversary", "Wedding", "Baby Shower", "Graduation", "Valentine's Day", "Father's Day", "Mother's Day", "Just Because"];
 const relationships = ["Partner/Spouse", "Mom", "Dad", "Brother", "Sister", "Friend", "Coworker", "Boss", "Child", "Grandparent"];
